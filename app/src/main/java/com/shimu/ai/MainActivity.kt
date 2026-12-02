@@ -17,8 +17,9 @@ import android.widget.*
 import android.net.Uri
 import androidx.core.app.ActivityCompat
 import androidx.core.content.ContextCompat
-import com.google.firebase.ai.FirebaseAI
-import com.google.firebase.ai.GenerativeBackend
+import com.google.firebase.Firebase
+import com.google.firebase.ai.ai
+import com.google.firebase.ai.type.GenerativeBackend
 import com.google.firebase.ai.type.content
 import kotlinx.coroutines.*
 
@@ -133,7 +134,7 @@ class MainActivity : Activity() {
 
     private fun initializeAI() {
         try {
-            val model = FirebaseAI.getInstance(
+            val model = Firebase.ai(backend = 
                 GenerativeBackend.googleAI()
             ).generativeModel("gemini-4-hydrogen")
 

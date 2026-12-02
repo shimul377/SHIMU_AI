@@ -1,4 +1,17 @@
+
 plugins {
-    id("com.android.application") version "9.4.0" apply false
-    id("org.jetbrains.kotlin.android") version "2.4.10" apply false
+    id("com.android.application")
+}
+
+android {
+    namespace = "com.shimu.ai"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "com.shimu.ai"
+        minSdk = 26
+        targetSdk = 35
+        versionCode = 1
+        versionName = "1.0"
+    }
 }

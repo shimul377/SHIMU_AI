@@ -1,17 +1,3 @@
-
 plugins {
-    id("com.android.application")
-}
-
-android {
-    namespace = "com.shimu.ai"
-    compileSdk = 36
-
-    defaultConfig {
-        applicationId = "com.shimu.ai"
-        minSdk = 26
-        targetSdk = 35
-        versionCode = 1
-        versionName = "1.0"
-    }
+    id("com.android.application") version "9.4.0" apply false
 }

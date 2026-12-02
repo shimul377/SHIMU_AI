@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "422362039154",
+    "firebase_url": "https://admin-a6ac9-default-rtdb.firebaseio.com",
+    "project_id": "admin-a6ac9",
+    "storage_bucket": "admin-a6ac9.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:422362039154:android:c3ab0474d612b3c910d3eb",
+        "android_client_info": {
+          "package_name": "com.shimu.ai"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBpSzibRTOuVeOz43PaaQfNvKsWRIiusRQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
